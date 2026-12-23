@@ -1,0 +1,13 @@
+[
+ {
+  "id": "panic-habib",
+  "title": "نوبة الهلع",
+  "author": "أ.د. طارق علي الحبيب",
+  "sub": "بروفسور واستشاري الطب النفسي",
+  "file": "books/panic_habib.pdf",
+  "cover": "books/panic_cover.jpg",
+  "text": "content/book_panic_text.json",
+  "note": "عرض تقديمي في 88 صفحة",
+  "pages": 88
+ }
+]
