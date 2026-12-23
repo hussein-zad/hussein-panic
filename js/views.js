@@ -24,7 +24,7 @@
       '<div class="row">' +
         '<img class="avatar" src="assets/img/portrait.jpg" alt="">' +
         '<div class="col">' +
-          '<div class="name">أ/ حسين أيمن محمد</div>' +
+          '<div class="name">أ. حسين أيمن محمد</div>' +
           '<div class="muted small">أخصائي نفسي إكلينيكي</div>' +
           '<div class="teal small b">تطبيق علاج نوبة الهلع</div>' +
         '</div>' +
@@ -706,7 +706,7 @@
   /* ================= about ================= */
   V.about = function () {
     return App.card('<div class="row"><img class="avatar" src="assets/img/portrait.jpg" alt="">' +
-      '<div class="col"><div class="b">أ/ حسين أيمن محمد</div>' +
+      '<div class="col"><div class="b">أ. حسين أيمن محمد</div>' +
       '<div class="muted small">أخصائي نفسي إكلينيكي</div>' +
       '<div class="teal small b">تطبيق علاج نوبة الهلع</div></div></div>') +
       App.card('<div class="h2">ما هو هذا التطبيق؟</div>' +
