@@ -1,5 +1,5 @@
 /* سكينة — offline cache */
-var CACHE = 'sakina-v1';
+var CACHE = 'panic-v1';
 var CORE = [
   './',
   'index.html',
@@ -32,7 +32,7 @@ self.addEventListener('install', function (e) {
 
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== CACHE; })
+    return Promise.all(keys.filter(function (k) { return k.indexOf('panic-') === 0 && k !== CACHE; })
       .map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
